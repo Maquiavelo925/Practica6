@@ -1,0 +1,14 @@
+entrada C:\Users\asus\Documents\Unreal Projects\Practica6\Fotogrametria | malla JackJack.obj | LODs [] | color JackJack_u1_v1_diffuse.png | normal None | cfg {'escala': 1.0, 'rotacion': [0, 0, -8], 'centrar': True}
+importado JackJack.obj ['/Game/Fotogrametria/SM_Relieve.SM_Relieve']
+importado JackJack.obj ['/Game/Fotogrametria/SM_Relieve.SM_Relieve']
+textura T_Relieve_Color JackJack_u1_v1_diffuse.png 4096 x 4096
+
+==== INFORME PARA EL README ====
+Tamaño en Unreal (Approx Size): 20.1 x 25.9 x 34.0 cm   (escala de importación 1.0)
+Base: Z min = 0.00 cm
+LOD0: 33991 triángulos
+LOD1: 16995 triángulos
+LOD2: 8498 triángulos
+LOD3: 3399 triángulos
+T_Relieve_Color: 4096 x 4096
+Si el tamaño no coincide con la medida real, pon "escala" en Fotogrametria/importar.json y vuelve a ejecutar.

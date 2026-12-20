@@ -1,0 +1,162 @@
+<RealityScan version="2.2.0.119430" sceneRevision="38" sceneId="{1C17BE10-BFF1-4435-B928-86A90123AB64}">
+    <certificates>
+    </certificates>
+    <coordinates>
+        <projectCoordinates index="-1"/>
+    </coordinates>
+    <source>
+        <input fileName="..\Fotogrametría\20261219_151903.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151911.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151913.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151914.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151915.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151916.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151917.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151919.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151920.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151922.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151924.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151940.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151941.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151942.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151943(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151943.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151944.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151945(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151945.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151946.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151947.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151953.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151954(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151954.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151955.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151956.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151957(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151957.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151958.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_151959.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152000(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152000.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152001.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152002.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152003.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152009.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152010.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152011.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152012.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152013(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152013.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152014.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152015.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152016.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152017(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152017.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152018(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152018.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152020.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152021(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152021.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152022.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152023(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152023.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152218.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152219.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152220.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152221.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152222.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152223.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152224.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152225.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152226(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152226.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152227.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152228.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152229(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152229.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152230.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152231.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152232(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152232.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152233.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152234.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152237.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152240.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152241.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152242.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152243.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152247.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152248.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152249(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152249.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152251.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152252.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152253.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152254(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152254.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152255.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152256(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152256.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152258.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152259.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152300(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152300.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152301.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152302.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152303.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152306.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152308.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152309.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152310.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152311(0).jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152311.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152312.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152314.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152315.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152318.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152319.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152320.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152321.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152322.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152323.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\Fotogrametría\20261219_152325.jpg" width="4080" height="3060" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+    </source>
+    <reconstructions selectedComponentId="{C692191F-7DCB-4DBE-8B8C-C3450E3E1D0C}">
+        <component name="Component 0" id="{4CA5154D-60D5-4129-982A-3181EEC39E15}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm6.dat" selectedModel="-1" sfmVisible="1"> 
+            <metadata fileName="JackJack4\metadata4.dat"/>
+        </component>
+        <component name="Component 1" id="{C692191F-7DCB-4DBE-8B8C-C3450E3E1D0C}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm7.dat" selectedModel="5" sfmVisible="0"> 
+            <colorNormalization name="colorNormalization" fileName="JackJack4\colorNormalization0.dat" />
+            <metadata fileName="JackJack4\metadata5.dat"/>
+            <model name="Model 1" fileName="JackJack4\model0.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="1"  >
+            </model>
+            <model name="Alta" fileName="JackJack4\model5.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="1"  >
+            </model>
+            <model name="Model 2" fileName="JackJack4\model6.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="3" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="1"  >
+            </model>
+            <model name="Model 3" fileName="JackJack4\model7.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="3.6873149219900370e-03" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Jack50k" fileName="JackJack4\model8.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="0" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="0"  >
+            </model>
+            <model name="Model 4" fileName="JackJack4\model9.dat" unwrappedArea="7.5677934719301993e+02" unwrappLargeTriRemThr="400.000000" minimalTexelSize="3.6873149219900370e-03" texturesUtilization="6.2270641326904297e-01" texelSize="4.3776324018836021e-03" chartsGutterSize="2" averageEdgeLength="1.8404918425734379e-01" coloringStyle="11" texturingStyle="2" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="0" unwrappingMethod ="0" unwrapModifiers ="1" unwrapName="413FEAE6-4A29-4906-A374-E45E1F2BB5B6606631b76ec98f0072cb0a09489c8014" cleanMark="2" selectedTxLayerGuid="{0D07DEFD-4E06-479E-919B-C895E85AA4A5}" depthMapsLibVersion="0"  >
+                <textures>
+                    <textureLayer texturingStyle="2" inputLayer="1" computationTime="52" id="{0D07DEFD-4E06-479E-919B-C895E85AA4A5}" />
+                    <textureLayer texturingStyle="4" computationTime="0" id="{4B7C1090-C8C9-4107-8F3B-C3968C03A7F9}" />
+                </textures>
+            </model>
+        </component>
+        <component name="Component 0 (1)" id="{28EC8E3A-21AB-4042-ADF1-83AA42DDDFBC}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm8.dat" selectedModel="-1" sfmVisible="1"> 
+            <metadata fileName="JackJack4\metadata6.dat"/>
+        </component>
+        <component name="Component 1 (1)" id="{7A6F8C7D-0BD4-460C-B503-1E334BBE1793}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm9.dat" selectedModel="-1" sfmVisible="1"> 
+        </component>
+        <component name="Component 0 (2)" id="{83FD58CE-2492-44C3-B0ED-6FD5FCCF3E49}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm10.dat" selectedModel="-1" sfmVisible="1"> 
+            <metadata fileName="JackJack4\metadata7.dat"/>
+        </component>
+        <component name="Component 1 (2)" id="{4964D145-43F4-4422-812A-4DAED4D502E1}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="JackJack4\sfm11.dat" selectedModel="-1" sfmVisible="1"> 
+        </component>
+    </reconstructions>
+    <entities name="entities" fileName="JackJack4\entities1.dat"/>
+    <animation fileName="JackJack4\animation1.dat"/>
+    <controlpoints fileName="JackJack4\controlpoints1.dat"/>
+    <appConfig fileName="JackJack4\appConfig1.dat" />
+</RealityScan>
